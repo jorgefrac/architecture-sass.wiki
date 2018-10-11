@@ -1,5 +1,7 @@
 ## Mixins
 - autoAlpha
+- calc
+- delay
 - full
 
 ## Extend
