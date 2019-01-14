@@ -1,5 +1,5 @@
 ## Function REM
-```
+```scss
 $baseFontSize : 14;
 @function rem($pixels, $context: $baseFontSize) {
   @if (unitless($pixels)) {
