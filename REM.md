@@ -14,3 +14,11 @@ $baseFontSize : 16;
   @return $pixels / $context * 1rem;
 }
 ```
+
+## Call function
+
+```css
+.class{
+ font-size: _rem(38);
+}
+```
